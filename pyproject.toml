@@ -10,7 +10,7 @@ license-files = ["LICEN[CS]E*"]
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "typer==0.27.2"
+    "typer==0.29.5"
 ]
 
 [project.urls]
@@ -22,27 +22,27 @@ bpp = "bpp.cli:app"
 
 [dependency-groups]
 dev = [
-    "nox>=2026.8.17",
-    "prek>=0.5.3",
-    "ruff>=0.16.8",
-    "mypy>=2.3.1",
-    "ty>=0.0.83",
+    "nox>=2026.12.24",
+    "prek>=0.6.2",
+    "ruff>=0.17.8",
+    "mypy>=2.5.0",
+    "ty>=1.5.0",
 ]
 tests = [
-    "pytest>=9.1.1",
-    "coverage>=7.16.1",
-    "pytest-randomly>=5.0.0",
-    "pytest-codspeed>=5.0.3",
+    "pytest>=9.2.0",
+    "coverage>=7.18.0",
+    "pytest-randomly>=5.1.0",
+    "pytest-codspeed>=5.1.0",
 ]
 docs = [
     "sphinx>=8.1.0",
     "furo>=2025.12.19",
-    "sphinx-autoapi>=3.8.1",
+    "sphinx-autoapi>=3.9.0",
     "releases>=2.1.1",
 ]
 
 [build-system]
-requires = ["setuptools>=84.0.0"]
+requires = ["setuptools>=84.2.1"]
 build-backend = "setuptools.build_meta"
 
 [tool.ruff]
